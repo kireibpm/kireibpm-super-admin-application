@@ -29,7 +29,7 @@
 
     <dependencies>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-admin-license</artifactId>
             <version>${project.version}</version>
             <type>zip</type>

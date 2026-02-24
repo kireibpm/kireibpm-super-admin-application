@@ -9,10 +9,10 @@
     <version>10.1.0</version>
     <packaging>pom</packaging>
 
-    <name>Bonita Super Administrator Application</name>
+    <name>KireiBPM Super Administrator Application</name>
     <description>This application allows to configure and administer the platform (technical user only)</description>
 
-    <url>https://www.bonitasoft.com</url>
+    <url>https://github.com/kireibpm/kireibpm-super-admin-application</url>
     <licenses>
         <license>
             <name>GPL-v2.0</name>
@@ -21,18 +21,17 @@
     </licenses>
     <developers>
         <developer>
-            <id>bonitasoft</id>
-            <name>Bonitasoft</name>
-            <email>rd.user@bonitasoft.com</email>
-            <organization>Bonitasoft</organization>
-            <organizationUrl>https://www.bonitasoft.com</organizationUrl>
+            <id>kireibpm</id>
+            <name>KireiBPM</name>
+            <organization>KireiBPM</organization>
+            <organizationUrl>https://github.com/kireibpm</organizationUrl>
         </developer>
     </developers>
     <scm child.scm.connection.inherit.append.path="false" child.scm.developerConnection.inherit.append.path="false"
          child.scm.url.inherit.append.path="false">
-        <connection>scm:git:git@github.com:bonitasoft/bonita-super-admin-application.git</connection>
-        <developerConnection>scm:git:git@github.com:bonitasoft/bonita-super-admin-application.git</developerConnection>
-        <url>https://github.com/bonitasoft/bonita-super-admin-application</url>
+        <connection>scm:git:git@github.com:kireibpm/kireibpm-super-admin-application.git</connection>
+        <developerConnection>scm:git:git@github.com:kireibpm/kireibpm-super-admin-application.git</developerConnection>
+        <url>https://github.com/kireibpm/kireibpm-super-admin-application</url>
     </scm>
 
     <properties>
@@ -55,73 +54,73 @@
 
     <dependencies>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-platform-maintenance</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-admin-user-list</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-admin-group-list</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-admin-role-list</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-admin-profile-list</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-admin-install-export-organization</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-admin-resource-list</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-admin-application-details</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-admin-application-list</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-admin-bdm</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>page-admin-user-details</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web.page</groupId>
+            <groupId>org.kireibpm.web.page</groupId>
             <artifactId>layout-bonita</artifactId>
             <version>${project.version}</version>
             <scope>provided</scope>
@@ -200,56 +199,56 @@
                         <configuration>
                             <artifactItems>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web.page</groupId>
+                                    <groupId>org.kireibpm.web.page</groupId>
                                     <artifactId>page-platform-maintenance</artifactId>
                                     <version>${project.version}</version>
                                     <classifier>sources</classifier>
                                     <type>zip</type>
                                 </artifactItem>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web.page</groupId>
+                                    <groupId>org.kireibpm.web.page</groupId>
                                     <artifactId>page-admin-user-list</artifactId>
                                     <version>${project.version}</version>
                                     <classifier>sources</classifier>
                                     <type>zip</type>
                                 </artifactItem>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web.page</groupId>
+                                    <groupId>org.kireibpm.web.page</groupId>
                                     <artifactId>page-admin-group-list</artifactId>
                                     <version>${project.version}</version>
                                     <classifier>sources</classifier>
                                     <type>zip</type>
                                 </artifactItem>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web.page</groupId>
+                                    <groupId>org.kireibpm.web.page</groupId>
                                     <artifactId>page-admin-role-list</artifactId>
                                     <version>${project.version}</version>
                                     <classifier>sources</classifier>
                                     <type>zip</type>
                                 </artifactItem>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web.page</groupId>
+                                    <groupId>org.kireibpm.web.page</groupId>
                                     <artifactId>page-admin-profile-list</artifactId>
                                     <version>${project.version}</version>
                                     <classifier>sources</classifier>
                                     <type>zip</type>
                                 </artifactItem>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web.page</groupId>
+                                    <groupId>org.kireibpm.web.page</groupId>
                                     <artifactId>page-admin-install-export-organization</artifactId>
                                     <version>${project.version}</version>
                                     <classifier>sources</classifier>
                                     <type>zip</type>
                                 </artifactItem>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web.page</groupId>
+                                    <groupId>org.kireibpm.web.page</groupId>
                                     <artifactId>page-admin-resource-list</artifactId>
                                     <version>${project.version}</version>
                                     <classifier>sources</classifier>
                                     <type>zip</type>
                                 </artifactItem>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web.page</groupId>
+                                    <groupId>org.kireibpm.web.page</groupId>
                                     <artifactId>layout-bonita</artifactId>
                                     <version>${project.version}</version>
                                     <classifier>sources</classifier>
@@ -270,7 +269,7 @@
                         <configuration>
                             <artifactItems>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web.page</groupId>
+                                    <groupId>org.kireibpm.web.page</groupId>
                                     <artifactId>layout-bonita</artifactId>
                                     <version>${project.version}</version>
                                     <type>zip</type>
@@ -297,7 +296,7 @@
                         <configuration>
                             <artifactItems>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web.page</groupId>
+                                    <groupId>org.kireibpm.web.page</groupId>
                                     <artifactId>page-admin-user-list</artifactId>
                                     <version>${project.version}</version>
                                     <type>zip</type>

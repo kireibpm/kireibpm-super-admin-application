@@ -8,7 +8,7 @@
 	<version>10.1.0</version>
 	<packaging>pom</packaging>
 
-	<name>Bonita Super Admin Applications</name>
+	<name>KireiBPM Super Admin Applications</name>
 
 	<modules>
 		<module>community</module>
